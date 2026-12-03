@@ -7,5 +7,8 @@
 - [Kosha](https://hushryn.github.io/kosha-demo/): Product overview and interactive example.
 - [Browser demo](https://hushryn.github.io/kosha-demo/kosha-demo.html): A personal finance sandbox. Entries remain in the browser.
 - [Kosha Demo](https://hushryn.github.io/kosha-demo/software/): Browser requirements and offline download.
+- [Stay inside the grocery budget](https://hushryn.github.io/kosha-demo/scenarios/grocery-budget/): Set a monthly limit for groceries. Log a purchase and check what’s left before your next shop.
+- [Put money aside for a trip](https://hushryn.github.io/kosha-demo/scenarios/trip-savings/): Set your target, log each contribution, and see how far you’ve got to go.
+- [See the next subscription charge](https://hushryn.github.io/kosha-demo/scenarios/subscriptions/): Enter your recurring payments once and review the next billing dates in one place.
 
 [Engineering summary](https://hushryn.github.io/kosha-demo/llms-full.txt)
