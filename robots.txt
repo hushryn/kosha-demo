@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /kosha-demo/admin
+Disallow: /kosha-demo/api/
+Disallow: /kosha-demo/orders/
+Disallow: /kosha-demo/account
+Disallow: /kosha-demo/workspaces/
+
+Sitemap: https://hushryn.github.io/kosha-demo/sitemap.xml

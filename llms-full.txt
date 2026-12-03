@@ -1,0 +1,17 @@
+# Kosha
+
+> A web application for personal and shared finance. It tracks income, spending, category limits, goals, and recurring payments.
+
+## Public pages
+
+- [Kosha](https://hushryn.github.io/kosha-demo/): Product overview and interactive example.
+- [Browser demo](https://hushryn.github.io/kosha-demo/kosha-demo.html): A personal finance sandbox. Entries remain in the browser.
+- [Kosha Demo](https://hushryn.github.io/kosha-demo/software/): Browser requirements and offline download.
+
+## Architecture
+
+The public site uses Next.js App Router. The downloadable demo is a self-contained HTML file. The full application stores workspace and transaction data in PostgreSQL, including member roles and transaction history. Catalog and order data use Drizzle with SQLite or Cloudflare D1. Online payment depends on the production Stripe configuration.
+
+## Finance model
+
+Income and expenses affect balance. Transfers between accounts are tracked separately from spending. Category limits are monthly. Goal contributions and recurring payment schedules are recorded separately.

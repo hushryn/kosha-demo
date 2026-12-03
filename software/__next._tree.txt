@@ -1,0 +1,5 @@
+:HL["/kosha-demo/_next/static/chunks/1t6skzq-1vhzh.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"software","h":96,"c":"$Q2"}]]
+0:{"b":"2lDvrj3gW6sDMQP2V5e8X","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

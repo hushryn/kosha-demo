@@ -1,0 +1,11 @@
+# Kosha
+
+> A web application for personal and shared finance. It tracks income, spending, category limits, goals, and recurring payments.
+
+## Public pages
+
+- [Kosha](https://hushryn.github.io/kosha-demo/): Product overview and interactive example.
+- [Browser demo](https://hushryn.github.io/kosha-demo/kosha-demo.html): A personal finance sandbox. Entries remain in the browser.
+- [Kosha Demo](https://hushryn.github.io/kosha-demo/software/): Browser requirements and offline download.
+
+[Engineering summary](https://hushryn.github.io/kosha-demo/llms-full.txt)
