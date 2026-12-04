@@ -1,4 +1,4 @@
-:HL["/kosha-demo/_next/static/chunks/0afgy8ce223an.css","style"]
+:HL["/kosha-demo/_next/static/chunks/3jdrz975_sox3.css","style"]
 :HC["/",""]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"nNHtjCsdKEluT2irYvlGd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"I-XcPFyyH17c_yPTfIrkz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

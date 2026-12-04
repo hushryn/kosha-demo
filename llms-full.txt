@@ -11,6 +11,13 @@
 - [Put money aside for a trip](https://hushryn.github.io/kosha-demo/scenarios/trip-savings/): Set your target, log each contribution, and see how far you’ve got to go.
 - [See the next subscription charge](https://hushryn.github.io/kosha-demo/scenarios/subscriptions/): Enter your recurring payments once and review the next billing dates in one place.
 
+### Kosha Demo
+
+https://hushryn.github.io/kosha-demo/software/
+
+> The monthly budget sandbox accepts income, posted expenses and planned expenses in USD. It returns current balance and balance after planned expenses, calculated in integer cents.
+> The standalone HTML file opens offline. It includes a transaction ledger, category budgets, savings goals and recurring payments. Local entries stay in the browser.
+
 ## Architecture
 
 The public site uses Next.js App Router. The downloadable demo is a self-contained HTML file and its entries stay on the device. GitHub Pages publishes the public catalog and guides. The separately hosted full application stores workspace and transaction data in PostgreSQL, including member roles and transaction history. Catalog and order data use Drizzle with SQLite or Cloudflare D1. Online payment depends on the production Stripe configuration.
