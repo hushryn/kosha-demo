@@ -1,4 +1,4 @@
-:HL["/kosha-demo/_next/static/chunks/3jdrz975_sox3.css","style"]
+:HL["/kosha-demo/_next/static/chunks/0afgy8ce223an.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"I-XcPFyyH17c_yPTfIrkz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"fjJHFfjFJCvh-V_aEX2Ux","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
