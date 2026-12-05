@@ -2,6 +2,10 @@
 
 > A web application for personal and shared finance. It tracks income, spending, category limits, goals, and recurring payments.
 
+Demo Mode is free and starts with sample data. [Start without an account](https://hushryn.github.io/kosha-demo/?demo=1).
+Kosha Pro costs $1.49 USD per month, billed monthly through a hosted provider when configured. [Plans](https://hushryn.github.io/kosha-demo/#access).
+[Source and releases](https://github.com/hushryn/kosha-demo)
+
 ## Public pages
 
 - [Kosha](https://hushryn.github.io/kosha-demo/): Product overview and interactive example.
