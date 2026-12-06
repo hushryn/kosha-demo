@@ -6,4 +6,4 @@
 :HL["/kosha-demo/_next/static/chunks/1r7hz77jyko45.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"software","h":96,"c":"$Q2"}]]
-0:{"b":"sV0xNtel8WBWAkLzJ2N4J","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ybam5r_VcZkAM2uHKrmbs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

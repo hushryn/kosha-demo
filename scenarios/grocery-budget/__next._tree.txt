@@ -6,4 +6,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"grocery-budget","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"scenarios","h":131168,"c":"$Q2"}]]
-0:{"b":"sV0xNtel8WBWAkLzJ2N4J","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"ybam5r_VcZkAM2uHKrmbs","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
