@@ -1,0 +1,54 @@
+1:"$Sreact.fragment"
+2:"/kosha-demo/_next/static/chunks/0tnfpz70pmjqt.js"
+3:"/kosha-demo/_next/static/chunks/3r98_8g3bkn2f.js"
+4:"/kosha-demo/_next/static/chunks/0c8h5zufx_hhd.js"
+5:"/kosha-demo/_next/static/chunks/3mkhyxgz69y2y.js"
+6:"PreferencesProvider"
+7:I[52683,["$2","$3","$4","$5"],"$6"]
+8:I[89974,["$2","$3","$4","$5"],"DemoProvider"]
+9:I[2894,["$2","$3","$4","$5"],"BillingProvider"]
+a:I[81580,["$2","$3","$4","$5"],"DemoShortcut"]
+b:I[39756,["$2","$3","$4","$5"],"default"]
+c:I[37457,["$2","$3","$4","$5"],"default"]
+d:I[97074,["$2","$3","$4","$5"],"DemoHud"]
+14:"/kosha-demo/_next/static/chunks/0v96ao4yx8kq1.js"
+15:"/kosha-demo/_next/static/chunks/0dxm1wwoptmt8.js"
+16:"/kosha-demo/_next/static/chunks/1m9gn7ew9vfpv.js"
+17:I[4501,["$2","$3","$4","$5","$14","$15","$16"],"BudgetWorkspace"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2","$3","$4","$5"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2","$3","$4","$5"],"$1c"]
+1e:"$Sreact.suspense"
+:HL["/kosha-demo/_next/static/chunks/3zsgsw7rg1-no.css","style"]
+:HL["/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","style"]
+:HL["/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","style"]
+:HL["/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","style"]
+:HL["/kosha-demo/_next/static/chunks/2xhdpe36byvfj.css","style"]
+:HL["/kosha-demo/_next/static/chunks/022dznuzt-aa-.css","style"]
+:HL["/kosha-demo/_next/static/chunks/0ywzj5rmq-b2n.css","style"]
+f:X
+12:X
+12:C
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Kosha\",\"item\":\"https://hushryn.github.io/kosha-demo/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Demo workspace\",\"item\":\"https://hushryn.github.io/kosha-demo/demo/\"}]}"}}],["$","$L17",null,{"base":"/kosha-demo","reference":"2026-12-06","embedded":true}]],[["$","link","0",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/022dznuzt-aa-.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/0ywzj5rmq-b2n.css","precedence":"next"}],["$","script","script-0",{"src":"/kosha-demo/_next/static/chunks/0v96ao4yx8kq1.js","async":true}],["$","script","script-1",{"src":"/kosha-demo/_next/static/chunks/0dxm1wwoptmt8.js","async":true}],["$","script","script-2",{"src":"/kosha-demo/_next/static/chunks/1m9gn7ew9vfpv.js","async":true}]],"$L18"]}],"p":"$@19","v":null,"s":"$f"}}]]
+10:[["children",{"s":"demo","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/3zsgsw7rg1-no.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2xhdpe36byvfj.css","precedence":"next"}],["$","script","script-0",{"src":"/kosha-demo/_next/static/chunks/0tnfpz70pmjqt.js","async":true}],["$","script","script-1",{"src":"/kosha-demo/_next/static/chunks/3r98_8g3bkn2f.js","async":true}],["$","script","script-2",{"src":"/kosha-demo/_next/static/chunks/0c8h5zufx_hhd.js","async":true}],["$","script","script-3",{"src":"/kosha-demo/_next/static/chunks/3mkhyxgz69y2y.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var p=JSON.parse(localStorage.getItem(\"kosha.workspace.preferences\")||\"null\");document.documentElement.dataset.koshaPalette=p&&[\"obsidian\",\"swiss\",\"emerald\",\"amber\",\"cobalt\"].includes(p.palette)?p.palette:\"obsidian\";if(p&&Number.isInteger(p.hue)&&p.hue>=0&&p.hue<=360)document.documentElement.style.setProperty(\"--ws-hue\",p.hue)}catch{}"}}],["$","style",null,{"children":"@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto } }"}]]}],["$","body",null,{"style":{"margin":0,"background":"#07080a"},"children":["$","$L7",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"children":[["$","$La",null,{}],["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Ld",null,{"demoHref":"/kosha-demo/kosha-demo.html","base":"/kosha-demo"}]]}]}]}]}]]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Demo workspace · Kosha"}],["$","meta","1",{"name":"description","content":"Use an interactive budget, ledger, forecast and settings workspace in your browser."}],["$","link","2",{"rel":"canonical","href":"https://hushryn.github.io/kosha-demo/demo/"}],["$","meta","3",{"property":"og:title","content":"Demo workspace · Kosha"}],["$","meta","4",{"property":"og:description","content":"Use an interactive budget, ledger, forecast and settings workspace in your browser."}],["$","meta","5",{"property":"og:url","content":"https://hushryn.github.io/kosha-demo/demo/"}],["$","meta","6",{"property":"og:site_name","content":"Kosha"}],["$","meta","7",{"property":"og:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Kosha — personal and shared finance"}],"$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$f"}},"a":"$@27","u":"$@28","b":"QaM6IRZvIMzlhOXBpaoXb"}
+29:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+2b:I[27201,["$2","$3","$4","$5"],"IconMark"]
+18:["$","$L29",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+1f:["$","meta","11",{"property":"og:type","content":"website"}]
+20:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
+21:["$","meta","13",{"name":"twitter:title","content":"Demo workspace · Kosha"}]
+22:["$","meta","14",{"name":"twitter:description","content":"Use an interactive budget, ledger, forecast and settings workspace in your browser."}]
+23:["$","meta","15",{"name":"twitter:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}]
+24:["$","link","16",{"rel":"icon","href":"/kosha-demo/icon.png"}]
+25:["$","$L2b","17",{}]
+f:300
+2a:null
+28:true
+f:C
+27:0
+11:"$undefined"
+e:"$undefined"
+26:"$undefined"
+19:"$undefined"

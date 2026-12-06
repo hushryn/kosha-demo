@@ -1,9 +1,11 @@
+:HL["/kosha-demo/_next/static/chunks/3zsgsw7rg1-no.css","style"]
+:HL["/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","style"]
 :HL["/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","style"]
 :HL["/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","style"]
 :HL["/kosha-demo/_next/static/chunks/2xhdpe36byvfj.css","style"]
 :HC["/",""]
 :HL["/kosha-demo/_next/static/chunks/022dznuzt-aa-.css","style"]
-:HL["/kosha-demo/_next/static/chunks/3zsgsw7rg1-no.css","style"]
+:HL["/kosha-demo/_next/static/chunks/0ywzj5rmq-b2n.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"budget","h":96,"c":"$Q2"}]]
-0:{"b":"ybam5r_VcZkAM2uHKrmbs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QaM6IRZvIMzlhOXBpaoXb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
