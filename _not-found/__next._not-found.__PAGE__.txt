@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:"/kosha-demo/_next/static/chunks/0tnfpz70pmjqt.js"
-3:"/kosha-demo/_next/static/chunks/3r98_8g3bkn2f.js"
-4:"/kosha-demo/_next/static/chunks/0c8h5zufx_hhd.js"
+2:"/kosha-demo/_next/static/chunks/1ua2kfq9s-me6.js"
+3:"/kosha-demo/_next/static/chunks/1suutqpw-37zg.js"
+4:"/kosha-demo/_next/static/chunks/1z2pp4c_ttca6.js"
 5:"/kosha-demo/_next/static/chunks/3mkhyxgz69y2y.js"
 6:"PreferencesProvider"
 7:I[52683,["$2","$3","$4","$5"],"$6"]
@@ -10,41 +10,42 @@
 a:I[81580,["$2","$3","$4","$5"],"DemoShortcut"]
 b:I[39756,["$2","$3","$4","$5"],"default"]
 c:I[37457,["$2","$3","$4","$5"],"default"]
-d:I[97074,["$2","$3","$4","$5"],"DemoHud"]
-14:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
-15:"$Sreact.suspense"
-18:"ViewportBoundary"
-19:I[97367,["$2","$3","$4","$5"],"$18"]
-1a:"MetadataBoundary"
-1b:I[97367,["$2","$3","$4","$5"],"$1a"]
-:HL["/kosha-demo/_next/static/chunks/3zsgsw7rg1-no.css","style"]
+d:I[12870,["$2","$3","$4","$5"],"DemoToaster"]
+e:I[97074,["$2","$3","$4","$5"],"DemoHud"]
+15:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$2","$3","$4","$5"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2","$3","$4","$5"],"$1b"]
+:HL["/kosha-demo/_next/static/chunks/123bj1u9tc29m.css","style"]
 :HL["/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","style"]
 :HL["/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","style"]
 :HL["/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","style"]
-:HL["/kosha-demo/_next/static/chunks/2xhdpe36byvfj.css","style"]
-f:X
-12:X
-12:C
-13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:children:props:children:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:children:props:children:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:children:props:children:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:children:props:children:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$f"}}]]
-10:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/3zsgsw7rg1-no.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2xhdpe36byvfj.css","precedence":"next"}],["$","script","script-0",{"src":"/kosha-demo/_next/static/chunks/0tnfpz70pmjqt.js","async":true}],["$","script","script-1",{"src":"/kosha-demo/_next/static/chunks/3r98_8g3bkn2f.js","async":true}],["$","script","script-2",{"src":"/kosha-demo/_next/static/chunks/0c8h5zufx_hhd.js","async":true}],["$","script","script-3",{"src":"/kosha-demo/_next/static/chunks/3mkhyxgz69y2y.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var p=JSON.parse(localStorage.getItem(\"kosha.workspace.preferences\")||\"null\");document.documentElement.dataset.koshaPalette=p&&[\"obsidian\",\"swiss\",\"emerald\",\"amber\",\"cobalt\"].includes(p.palette)?p.palette:\"obsidian\";if(p&&Number.isInteger(p.hue)&&p.hue>=0&&p.hue<=360)document.documentElement.style.setProperty(\"--ws-hue\",p.hue)}catch{}"}}],["$","style",null,{"children":"@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto } }"}]]}],["$","body",null,{"style":{"margin":0,"background":"#07080a"},"children":["$","$L7",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"children":[["$","$La",null,{}],["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Ld",null,{"demoHref":"/kosha-demo/kosha-demo.html","base":"/kosha-demo"}]]}]}]}]}]]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kosha — Personal & shared finance"}],["$","meta","1",{"name":"description","content":"Record income and expenses, set spending limits, and save for goals. Try Kosha with sample data and no account."}],["$","link","2",{"rel":"canonical","href":"https://hushryn.github.io/kosha-demo/"}],["$","meta","3",{"property":"og:title","content":"Kosha — Personal & shared finance"}],["$","meta","4",{"property":"og:description","content":"Record income and expenses, set spending limits, and save for goals. Try Kosha with sample data and no account."}],["$","meta","5",{"property":"og:url","content":"https://hushryn.github.io/kosha-demo/"}],["$","meta","6",{"property":"og:site_name","content":"Kosha"}],["$","meta","7",{"property":"og:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$f"}},"a":"$@27","u":"$@28","b":"QaM6IRZvIMzlhOXBpaoXb"}
-29:I[27201,["$2","$3","$4","$5"],"IconMark"]
-16:null
-1c:["$","meta","8",{"property":"og:image:width","content":"1200"}]
-1d:["$","meta","9",{"property":"og:image:height","content":"630"}]
-1e:["$","meta","10",{"property":"og:image:alt","content":"Kosha — personal and shared finance"}]
-1f:["$","meta","11",{"property":"og:type","content":"website"}]
-20:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
-21:["$","meta","13",{"name":"twitter:title","content":"Kosha — Personal & shared finance"}]
-22:["$","meta","14",{"name":"twitter:description","content":"Record income and expenses, set spending limits, and save for goals. Try Kosha with sample data and no account."}]
-23:["$","meta","15",{"name":"twitter:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}]
-24:["$","link","16",{"rel":"icon","href":"/kosha-demo/icon.png"}]
-25:["$","$L29","17",{}]
-f:300
-28:true
-f:C
-27:0
-11:"$undefined"
-e:"$undefined"
-26:"$undefined"
-17:"$undefined"
+:HL["/kosha-demo/_next/static/chunks/2wciso3-s3154.css","style"]
+10:X
+13:X
+13:C
+14:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:children:props:children:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:children:props:children:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:children:props:children:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:children:1:props:children:props:children:props:children:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],null,["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$10"}}]]
+11:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/123bj1u9tc29m.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2wciso3-s3154.css","precedence":"next"}],["$","script","script-0",{"src":"/kosha-demo/_next/static/chunks/1ua2kfq9s-me6.js","async":true}],["$","script","script-1",{"src":"/kosha-demo/_next/static/chunks/1suutqpw-37zg.js","async":true}],["$","script","script-2",{"src":"/kosha-demo/_next/static/chunks/1z2pp4c_ttca6.js","async":true}],["$","script","script-3",{"src":"/kosha-demo/_next/static/chunks/3mkhyxgz69y2y.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var p=JSON.parse(localStorage.getItem(\"kosha.workspace.preferences\")||\"null\");document.documentElement.dataset.koshaPalette=p&&[\"obsidian\",\"swiss\",\"emerald\",\"amber\",\"cobalt\"].includes(p.palette)?p.palette:\"obsidian\";if(p&&Number.isInteger(p.hue)&&p.hue>=0&&p.hue<=360)document.documentElement.style.setProperty(\"--ws-hue\",p.hue)}catch{}"}}],["$","style",null,{"children":"@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto } }"}]]}],["$","body",null,{"style":{"margin":0,"background":"#07080a"},"children":["$","$L7",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"children":[["$","$La",null,{}],["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Ld",null,{}],["$","$Le",null,{"demoHref":"/kosha-demo/kosha-demo.html","base":"/kosha-demo"}]]}]}]}]}]]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kosha — Personal & shared finance"}],["$","meta","1",{"name":"description","content":"Record income and expenses, set spending limits, and save for goals. Try Kosha with sample data and no account."}],["$","link","2",{"rel":"canonical","href":"https://hushryn.github.io/kosha-demo/"}],["$","meta","3",{"property":"og:title","content":"Kosha — Personal & shared finance"}],["$","meta","4",{"property":"og:description","content":"Record income and expenses, set spending limits, and save for goals. Try Kosha with sample data and no account."}],["$","meta","5",{"property":"og:url","content":"https://hushryn.github.io/kosha-demo/"}],["$","meta","6",{"property":"og:site_name","content":"Kosha"}],["$","meta","7",{"property":"og:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}],"$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]}],null]}],null]}],"p":"$@27","v":null,"s":"$10"}},"a":"$@28","u":"$@29","b":"kpW_Fw_Smtd1iEjxMsUgh"}
+2a:I[27201,["$2","$3","$4","$5"],"IconMark"]
+17:null
+1d:["$","meta","8",{"property":"og:image:width","content":"1200"}]
+1e:["$","meta","9",{"property":"og:image:height","content":"630"}]
+1f:["$","meta","10",{"property":"og:image:alt","content":"Kosha — personal and shared finance"}]
+20:["$","meta","11",{"property":"og:type","content":"website"}]
+21:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","13",{"name":"twitter:title","content":"Kosha — Personal & shared finance"}]
+23:["$","meta","14",{"name":"twitter:description","content":"Record income and expenses, set spending limits, and save for goals. Try Kosha with sample data and no account."}]
+24:["$","meta","15",{"name":"twitter:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}]
+25:["$","link","16",{"rel":"icon","href":"/kosha-demo/icon.png"}]
+26:["$","$L2a","17",{}]
+10:300
+29:true
+10:C
+28:0
+12:"$undefined"
+f:"$undefined"
+27:"$undefined"
+18:"$undefined"

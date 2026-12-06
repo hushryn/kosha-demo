@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:"/kosha-demo/_next/static/chunks/0tnfpz70pmjqt.js"
-3:"/kosha-demo/_next/static/chunks/3r98_8g3bkn2f.js"
-4:"/kosha-demo/_next/static/chunks/0c8h5zufx_hhd.js"
+2:"/kosha-demo/_next/static/chunks/1ua2kfq9s-me6.js"
+3:"/kosha-demo/_next/static/chunks/1suutqpw-37zg.js"
+4:"/kosha-demo/_next/static/chunks/1z2pp4c_ttca6.js"
 5:"/kosha-demo/_next/static/chunks/3mkhyxgz69y2y.js"
 6:"PreferencesProvider"
 7:I[52683,["$2","$3","$4","$5"],"$6"]
@@ -10,46 +10,49 @@
 a:I[81580,["$2","$3","$4","$5"],"DemoShortcut"]
 b:I[39756,["$2","$3","$4","$5"],"default"]
 c:I[37457,["$2","$3","$4","$5"],"default"]
-d:I[97074,["$2","$3","$4","$5"],"DemoHud"]
-16:"/kosha-demo/_next/static/chunks/13b91l89jmeqt.js"
-17:"/kosha-demo/_next/static/chunks/0dxm1wwoptmt8.js"
-18:I[57232,["$2","$3","$4","$5","$16","$17"],"ScenarioDetail"]
-1b:"ViewportBoundary"
-1c:I[97367,["$2","$3","$4","$5"],"$1b"]
-1d:"MetadataBoundary"
-1e:I[97367,["$2","$3","$4","$5"],"$1d"]
-1f:"$Sreact.suspense"
-:HL["/kosha-demo/_next/static/chunks/3zsgsw7rg1-no.css","style"]
+d:I[12870,["$2","$3","$4","$5"],"DemoToaster"]
+e:I[97074,["$2","$3","$4","$5"],"DemoHud"]
+17:"/kosha-demo/_next/static/chunks/2h_l_nrfp5l45.js"
+18:"/kosha-demo/_next/static/chunks/05kgmyk93n7vg.js"
+19:"/kosha-demo/_next/static/chunks/2gw0h65b-a76j.js"
+1a:I[57232,["$2","$3","$4","$5","$17","$18","$19"],"ScenarioDetail"]
+1e:"ViewportBoundary"
+1f:I[97367,["$2","$3","$4","$5"],"$1e"]
+20:"MetadataBoundary"
+21:I[97367,["$2","$3","$4","$5"],"$20"]
+22:"$Sreact.suspense"
+:HL["/kosha-demo/_next/static/chunks/123bj1u9tc29m.css","style"]
 :HL["/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","style"]
 :HL["/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","style"]
 :HL["/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","style"]
-:HL["/kosha-demo/_next/static/chunks/2xhdpe36byvfj.css","style"]
+:HL["/kosha-demo/_next/static/chunks/2wciso3-s3154.css","style"]
 :HL["/kosha-demo/_next/static/chunks/022dznuzt-aa-.css","style"]
-f:X
-12:X
-12:C
-15:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Kosha\",\"item\":\"https://hushryn.github.io/kosha-demo/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Put money aside for a trip\",\"item\":\"https://hushryn.github.io/kosha-demo/scenarios/trip-savings/\"}]}"}}],["$","$L18",null,{"index":1,"home":"/kosha-demo/","demo":"/kosha-demo/kosha-demo.html"}]],[["$","link","0",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/022dznuzt-aa-.css","precedence":"next"}],["$","script","script-0",{"src":"/kosha-demo/_next/static/chunks/13b91l89jmeqt.js","async":true}],["$","script","script-1",{"src":"/kosha-demo/_next/static/chunks/0dxm1wwoptmt8.js","async":true}]],"$L19"]}],"p":"$@1a","v":null,"s":"$f"}}]]
-13:[["children",{"s":{"n":"slug","t":"d","k":"trip-savings","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
-10:[["children",{"s":"scenarios","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/3zsgsw7rg1-no.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2xhdpe36byvfj.css","precedence":"next"}],["$","script","script-0",{"src":"/kosha-demo/_next/static/chunks/0tnfpz70pmjqt.js","async":true}],["$","script","script-1",{"src":"/kosha-demo/_next/static/chunks/3r98_8g3bkn2f.js","async":true}],["$","script","script-2",{"src":"/kosha-demo/_next/static/chunks/0c8h5zufx_hhd.js","async":true}],["$","script","script-3",{"src":"/kosha-demo/_next/static/chunks/3mkhyxgz69y2y.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var p=JSON.parse(localStorage.getItem(\"kosha.workspace.preferences\")||\"null\");document.documentElement.dataset.koshaPalette=p&&[\"obsidian\",\"swiss\",\"emerald\",\"amber\",\"cobalt\"].includes(p.palette)?p.palette:\"obsidian\";if(p&&Number.isInteger(p.hue)&&p.hue>=0&&p.hue<=360)document.documentElement.style.setProperty(\"--ws-hue\",p.hue)}catch{}"}}],["$","style",null,{"children":"@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto } }"}]]}],["$","body",null,{"style":{"margin":0,"background":"#07080a"},"children":["$","$L7",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"children":[["$","$La",null,{}],["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Ld",null,{"demoHref":"/kosha-demo/kosha-demo.html","base":"/kosha-demo"}]]}]}]}]}]]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Put money aside for a trip · Kosha"}],["$","meta","1",{"name":"description","content":"Set your target, log each contribution, and see how far you’ve got to go."}],["$","link","2",{"rel":"canonical","href":"https://hushryn.github.io/kosha-demo/scenarios/trip-savings/"}],["$","meta","3",{"property":"og:title","content":"Put money aside for a trip · Kosha"}],["$","meta","4",{"property":"og:description","content":"Set your target, log each contribution, and see how far you’ve got to go."}],["$","meta","5",{"property":"og:url","content":"https://hushryn.github.io/kosha-demo/scenarios/trip-savings/"}],["$","meta","6",{"property":"og:site_name","content":"Kosha"}],["$","meta","7",{"property":"og:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],"$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27"]}]}],null]}],null]}],"p":"$@28","v":null,"s":"$f"}},"a":"$@29","u":"$@2a","b":"QaM6IRZvIMzlhOXBpaoXb"}
-2b:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
-2d:I[27201,["$2","$3","$4","$5"],"IconMark"]
-19:["$","$L2b",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
-20:["$","meta","10",{"property":"og:image:alt","content":"Kosha — personal and shared finance"}]
-21:["$","meta","11",{"property":"og:type","content":"website"}]
-22:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
-23:["$","meta","13",{"name":"twitter:title","content":"Put money aside for a trip · Kosha"}]
-24:["$","meta","14",{"name":"twitter:description","content":"Set your target, log each contribution, and see how far you’ve got to go."}]
-25:["$","meta","15",{"name":"twitter:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}]
-26:["$","link","16",{"rel":"icon","href":"/kosha-demo/icon.png"}]
-27:["$","$L2d","17",{}]
-f:300
-2c:null
-2a:true
-f:C
-29:0
-14:"$undefined"
-11:"$undefined"
-e:"$undefined"
-28:"$undefined"
-1a:"$undefined"
+10:X
+13:X
+13:C
+16:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Kosha\",\"item\":\"https://hushryn.github.io/kosha-demo/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Put money aside for a trip\",\"item\":\"https://hushryn.github.io/kosha-demo/scenarios/trip-savings/\"}]}"}}],["$","$L1a",null,{"index":1,"home":"/kosha-demo/","demo":"/kosha-demo/kosha-demo.html"}]],[["$","link","0",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/022dznuzt-aa-.css","precedence":"next"}],["$","script","script-0",{"src":"/kosha-demo/_next/static/chunks/2h_l_nrfp5l45.js","async":true}],["$","script","script-1",{"src":"/kosha-demo/_next/static/chunks/05kgmyk93n7vg.js","async":true}],"$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$10"}}]]
+14:[["children",{"s":{"n":"slug","t":"d","k":"trip-savings","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"scenarios","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/123bj1u9tc29m.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2wciso3-s3154.css","precedence":"next"}],["$","script","script-0",{"src":"/kosha-demo/_next/static/chunks/1ua2kfq9s-me6.js","async":true}],["$","script","script-1",{"src":"/kosha-demo/_next/static/chunks/1suutqpw-37zg.js","async":true}],["$","script","script-2",{"src":"/kosha-demo/_next/static/chunks/1z2pp4c_ttca6.js","async":true}],["$","script","script-3",{"src":"/kosha-demo/_next/static/chunks/3mkhyxgz69y2y.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var p=JSON.parse(localStorage.getItem(\"kosha.workspace.preferences\")||\"null\");document.documentElement.dataset.koshaPalette=p&&[\"obsidian\",\"swiss\",\"emerald\",\"amber\",\"cobalt\"].includes(p.palette)?p.palette:\"obsidian\";if(p&&Number.isInteger(p.hue)&&p.hue>=0&&p.hue<=360)document.documentElement.style.setProperty(\"--ws-hue\",p.hue)}catch{}"}}],["$","style",null,{"children":"@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto } }"}]]}],["$","body",null,{"style":{"margin":0,"background":"#07080a"},"children":["$","$L7",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"children":[["$","$La",null,{}],["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Ld",null,{}],["$","$Le",null,{"demoHref":"/kosha-demo/kosha-demo.html","base":"/kosha-demo"}]]}]}]}]}]]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Put money aside for a trip · Kosha"}],["$","meta","1",{"name":"description","content":"Set your target, log each contribution, and see how far you’ve got to go."}],["$","link","2",{"rel":"canonical","href":"https://hushryn.github.io/kosha-demo/scenarios/trip-savings/"}],["$","meta","3",{"property":"og:title","content":"Put money aside for a trip · Kosha"}],["$","meta","4",{"property":"og:description","content":"Set your target, log each contribution, and see how far you’ve got to go."}],["$","meta","5",{"property":"og:url","content":"https://hushryn.github.io/kosha-demo/scenarios/trip-savings/"}],["$","meta","6",{"property":"og:site_name","content":"Kosha"}],["$","meta","7",{"property":"og:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],"$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$10"}},"a":"$@2c","u":"$@2d","b":"kpW_Fw_Smtd1iEjxMsUgh"}
+2e:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+30:I[27201,["$2","$3","$4","$5"],"IconMark"]
+1b:["$","script","script-2",{"src":"/kosha-demo/_next/static/chunks/2gw0h65b-a76j.js","async":true}]
+1c:["$","$L2e",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+23:["$","meta","10",{"property":"og:image:alt","content":"Kosha — personal and shared finance"}]
+24:["$","meta","11",{"property":"og:type","content":"website"}]
+25:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","13",{"name":"twitter:title","content":"Put money aside for a trip · Kosha"}]
+27:["$","meta","14",{"name":"twitter:description","content":"Set your target, log each contribution, and see how far you’ve got to go."}]
+28:["$","meta","15",{"name":"twitter:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}]
+29:["$","link","16",{"rel":"icon","href":"/kosha-demo/icon.png"}]
+2a:["$","$L30","17",{}]
+10:300
+2f:null
+2d:true
+10:C
+2c:0
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+2b:"$undefined"
+1d:"$undefined"
