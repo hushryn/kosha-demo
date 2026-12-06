@@ -3,6 +3,7 @@ uniform vec2 resolution;
 uniform vec2 pointer;
 uniform float time;
 uniform float scroll;
+uniform float risk;
 float hash(float n) { return fract(sin(n * 91.7) * 43758.5453); }
 void main() {
   vec2 p = uvPosition * resolution;
@@ -18,5 +19,5 @@ void main() {
   float attention = 1.0 - smoothstep(0.0, 0.65, distance(uvPosition, pointer));
   float mask = smoothstep(0.03, 0.7, uvPosition.x) * smoothstep(0.0, 0.22, uvPosition.y) * (1.0 - smoothstep(0.84, 1.0, uvPosition.y));
   float alpha = (rail + joint) * (0.055 + pulse * 0.20 + attention * 0.055) * mask;
-  gl_FragColor = vec4(0.93, 0.77, 0.55, alpha);
+  gl_FragColor = vec4(mix(vec3(0.57, 0.72, 0.64), vec3(0.93, 0.70, 0.36), risk), alpha);
 }
