@@ -2,8 +2,8 @@
 :HL["/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","style"]
 :HL["/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","style"]
 :HL["/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","style"]
-:HL["/kosha-demo/_next/static/chunks/2wciso3-s3154.css","style"]
+:HL["/kosha-demo/_next/static/chunks/0xqz9wpoaqgjd.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"admin","h":96,"c":"$Q2"}]]
-0:{"b":"kpW_Fw_Smtd1iEjxMsUgh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"DNNOuCpqnMiSaGZaOQ9tp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

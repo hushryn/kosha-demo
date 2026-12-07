@@ -1,63 +1,63 @@
 1:"$Sreact.fragment"
 2:"/kosha-demo/_next/static/chunks/1ua2kfq9s-me6.js"
-3:"/kosha-demo/_next/static/chunks/1suutqpw-37zg.js"
-4:"/kosha-demo/_next/static/chunks/1z2pp4c_ttca6.js"
-5:"/kosha-demo/_next/static/chunks/3mkhyxgz69y2y.js"
-6:"PreferencesProvider"
-7:I[52683,["$2","$3","$4","$5"],"$6"]
-8:I[89974,["$2","$3","$4","$5"],"DemoProvider"]
-9:I[2894,["$2","$3","$4","$5"],"BillingProvider"]
-a:I[81580,["$2","$3","$4","$5"],"DemoShortcut"]
-b:I[39756,["$2","$3","$4","$5"],"default"]
-c:I[37457,["$2","$3","$4","$5"],"default"]
-d:I[12870,["$2","$3","$4","$5"],"DemoToaster"]
-e:I[97074,["$2","$3","$4","$5"],"DemoHud"]
-1d:"ViewportBoundary"
-1e:I[97367,["$2","$3","$4","$5"],"$1d"]
-1f:"MetadataBoundary"
-20:I[97367,["$2","$3","$4","$5"],"$1f"]
-21:"$Sreact.suspense"
+3:"/kosha-demo/_next/static/chunks/2ipgz4lst7_64.js"
+4:"/kosha-demo/_next/static/chunks/28lgr1ocz4n9s.js"
+5:"/kosha-demo/_next/static/chunks/32pkkwbge4f2r.js"
+6:"/kosha-demo/_next/static/chunks/078u4xm-4qczf.js"
+7:"PreferencesProvider"
+8:I[52683,["$2","$3","$4","$5","$6"],"$7"]
+9:I[89974,["$2","$3","$4","$5","$6"],"DemoProvider"]
+a:I[2894,["$2","$3","$4","$5","$6"],"BillingProvider"]
+b:I[81580,["$2","$3","$4","$5","$6"],"DemoShortcut"]
+c:I[39756,["$2","$3","$4","$5","$6"],"default"]
+d:I[37457,["$2","$3","$4","$5","$6"],"default"]
+e:I[12870,["$2","$3","$4","$5","$6"],"DemoToaster"]
+f:I[97074,["$2","$3","$4","$5","$6"],"DemoHud"]
+1b:"ViewportBoundary"
+1c:I[97367,["$2","$3","$4","$5","$6"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$2","$3","$4","$5","$6"],"$1d"]
+1f:"$Sreact.suspense"
 :HL["/kosha-demo/_next/static/chunks/123bj1u9tc29m.css","style"]
 :HL["/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","style"]
 :HL["/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","style"]
 :HL["/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","style"]
-:HL["/kosha-demo/_next/static/chunks/2wciso3-s3154.css","style"]
-10:X
-11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Kosha\",\"url\":\"https://hushryn.github.io/kosha-demo/\",\"logo\":\"https://hushryn.github.io/kosha-demo/og-kosha.png\"}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Where does the demo store my data?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Demo Mode stores changes in this browser. Reset State restores the sample workspace.\"}},{\"@type\":\"Question\",\"name\":\"Can I use it without the internet?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Download the HTML file and open it in a browser. Every copy starts with sample data.\"}},{\"@type\":\"Question\",\"name\":\"How do I subscribe to Kosha Pro?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Kosha Pro costs $1.49 per month. Hosted checkout opens when a payment provider is configured.\"}}]}"}}],"$L12"],"$L13","$L14"],["$L15","$L16","$L17","$L18","$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$10"}}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/123bj1u9tc29m.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2wciso3-s3154.css","precedence":"next"}],["$","script","script-0",{"src":"/kosha-demo/_next/static/chunks/1ua2kfq9s-me6.js","async":true}],["$","script","script-1",{"src":"/kosha-demo/_next/static/chunks/1suutqpw-37zg.js","async":true}],["$","script","script-2",{"src":"/kosha-demo/_next/static/chunks/1z2pp4c_ttca6.js","async":true}],["$","script","script-3",{"src":"/kosha-demo/_next/static/chunks/3mkhyxgz69y2y.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var p=JSON.parse(localStorage.getItem(\"kosha.workspace.preferences\")||\"null\");document.documentElement.dataset.koshaPalette=p&&[\"obsidian\",\"swiss\",\"emerald\",\"amber\",\"cobalt\"].includes(p.palette)?p.palette:\"obsidian\";if(p&&Number.isInteger(p.hue)&&p.hue>=0&&p.hue<=360)document.documentElement.style.setProperty(\"--ws-hue\",p.hue)}catch{}"}}],["$","style",null,{"children":"@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto } }"}]]}],["$","body",null,{"style":{"margin":0,"background":"#07080a"},"children":["$","$L7",null,{"children":["$","$L8",null,{"children":["$","$L9",null,{"children":[["$","$La",null,{}],["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Ld",null,{}],["$","$Le",null,{"demoHref":"/kosha-demo/kosha-demo.html","base":"/kosha-demo"}]]}]}]}]}]]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kosha — Personal & shared finance"}],["$","meta","1",{"name":"description","content":"Record income and expenses, set spending limits, and save for goals. Try Kosha with sample data and no account."}],["$","link","2",{"rel":"canonical","href":"https://hushryn.github.io/kosha-demo/"}],["$","meta","3",{"property":"og:title","content":"Kosha — Personal & shared finance"}],["$","meta","4",{"property":"og:description","content":"Record income and expenses, set spending limits, and save for goals. Try Kosha with sample data and no account."}],["$","meta","5",{"property":"og:url","content":"https://hushryn.github.io/kosha-demo/"}],["$","meta","6",{"property":"og:site_name","content":"Kosha"}],["$","meta","7",{"property":"og:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],"$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$10"}},"a":"$@2c","u":"$@2d","b":"kpW_Fw_Smtd1iEjxMsUgh"}
-2e:"/kosha-demo/_next/static/chunks/2yomm8zw-bsby.js"
-2f:"/kosha-demo/_next/static/chunks/0du8uigbi3_zk.js"
-30:"/kosha-demo/_next/static/chunks/02rhh4wlkdo0i.js"
-31:"/kosha-demo/_next/static/chunks/05kgmyk93n7vg.js"
-32:"/kosha-demo/_next/static/chunks/2gw0h65b-a76j.js"
-33:I[84685,["$2","$3","$4","$5","$2e","$2f","$30","$31","$32"],"Flagship"]
-34:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
-36:I[27201,["$2","$3","$4","$5"],"IconMark"]
-:HL["/kosha-demo/_next/static/chunks/022dznuzt-aa-.css","style"]
-12:["$","script",null,{"type":"speculationrules","dangerouslySetInnerHTML":{"__html":"{\"prefetch\":[{\"where\":{\"selector_matches\":\"a[data-public-prefetch]\"},\"eagerness\":\"moderate\"}]}"}}]
+:HL["/kosha-demo/_next/static/chunks/0xqz9wpoaqgjd.css","style"]
+11:X
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Kosha\",\"url\":\"https://hushryn.github.io/kosha-demo/\",\"logo\":\"https://hushryn.github.io/kosha-demo/og-kosha.png\"}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Where is my budget stored?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Your budget stays in this browser and follows you into the full app on this device.\"}}]}"}}],["$","script",null,{"type":"speculationrules","dangerouslySetInnerHTML":{"__html":"{\"prefetch\":[{\"where\":{\"selector_matches\":\"a[data-public-prefetch]\"},\"eagerness\":\"moderate\"}]}"}}]],"$L13","$L14"],["$L15","$L16","$L17","$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$11"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/123bj1u9tc29m.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/1_thiujt3e9s1.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/2zxudiv9ae1x1.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/0djzea8z8bf51.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/0xqz9wpoaqgjd.css","precedence":"next"}],["$","script","script-0",{"src":"/kosha-demo/_next/static/chunks/1ua2kfq9s-me6.js","async":true}],["$","script","script-1",{"src":"/kosha-demo/_next/static/chunks/2ipgz4lst7_64.js","async":true}],["$","script","script-2",{"src":"/kosha-demo/_next/static/chunks/28lgr1ocz4n9s.js","async":true}],["$","script","script-3",{"src":"/kosha-demo/_next/static/chunks/32pkkwbge4f2r.js","async":true}],["$","script","script-4",{"src":"/kosha-demo/_next/static/chunks/078u4xm-4qczf.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var p=JSON.parse(localStorage.getItem(\"kosha.workspace.preferences\")||\"null\");document.documentElement.dataset.koshaPalette=p&&[\"obsidian\",\"swiss\",\"emerald\",\"amber\",\"cobalt\"].includes(p.palette)?p.palette:\"obsidian\";if(p&&p.privacy===true)document.documentElement.dataset.privacy=\"true\";if(p&&Number.isInteger(p.hue)&&p.hue>=0&&p.hue<=360)document.documentElement.style.setProperty(\"--ws-hue\",p.hue)}catch{}"}}],["$","style",null,{"children":"@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto } }"}]]}],["$","body",null,{"style":{"margin":0,"background":"#07080a"},"children":["$","$L8",null,{"children":["$","$L9",null,{"home":"/kosha-demo","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Le",null,{}],["$","$Lf",null,{"demoHref":"/kosha-demo/kosha-demo.html","base":"/kosha-demo"}]]}]}]}]}]]}]]}],"p":"$@10","v":null,"s":"$11"},"c":"$Q12"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kosha — Monthly salary and budget planner"}],["$","meta","1",{"name":"description","content":"Split your monthly salary into categories and see how much you can spend today. Try the interactive budget planner without signing up."}],["$","link","2",{"rel":"canonical","href":"https://hushryn.github.io/kosha-demo/"}],["$","meta","3",{"property":"og:title","content":"Kosha — Monthly salary and budget planner"}],["$","meta","4",{"property":"og:description","content":"Split your monthly salary into categories and see how much you can spend today. Try the interactive budget planner without signing up."}],"$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}],null]}],null]}],"p":"$@2d","v":null,"s":"$11"}},"a":"$@2e","u":"$@2f","b":"DNNOuCpqnMiSaGZaOQ9tp"}
+30:"/kosha-demo/_next/static/chunks/24l69v6cdpbdu.js"
+31:"/kosha-demo/_next/static/chunks/1d1wmaxy3id8c.js"
+32:"/kosha-demo/_next/static/chunks/28n3byy9e5qmt.js"
+33:I[65831,["$2","$3","$4","$5","$6","$30","$31","$32"],"SalaryWorkspace"]
+34:I[97367,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+36:I[27201,["$2","$3","$4","$5","$6"],"IconMark"]
+:HL["/kosha-demo/_next/static/chunks/05_otsamt9r4i.css","style"]
 13:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"SoftwareApplication\",\"name\":\"Kosha\",\"description\":\"Personal and shared finance with a browser demo and monthly subscription.\",\"url\":\"https://hushryn.github.io/kosha-demo/\",\"applicationCategory\":\"FinanceApplication\",\"operatingSystem\":\"Any (web browser)\",\"offers\":[{\"@type\":\"Offer\",\"name\":\"Demo Mode\",\"price\":\"0.00\",\"priceCurrency\":\"USD\",\"availability\":\"https://schema.org/InStock\",\"url\":\"https://hushryn.github.io/kosha-demo/?demo=1\"},{\"@type\":\"Offer\",\"name\":\"Kosha Pro Monthly Subscription\",\"price\":\"1.49\",\"priceCurrency\":\"USD\",\"url\":\"https://hushryn.github.io/kosha-demo/#access\",\"priceSpecification\":{\"@type\":\"UnitPriceSpecification\",\"price\":\"1.49\",\"priceCurrency\":\"USD\",\"billingIncrement\":1,\"unitCode\":\"MON\"}}]}"}}]
-14:["$","$L33",null,{"path":"/kosha-demo","demoHref":"/kosha-demo/kosha-demo.html","downloadHref":"/kosha-demo/kosha-demo.html"}]
-15:["$","link","0",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/022dznuzt-aa-.css","precedence":"next"}]
-16:["$","script","script-0",{"src":"/kosha-demo/_next/static/chunks/2yomm8zw-bsby.js","async":true}]
-17:["$","script","script-1",{"src":"/kosha-demo/_next/static/chunks/0du8uigbi3_zk.js","async":true}]
-18:["$","script","script-2",{"src":"/kosha-demo/_next/static/chunks/02rhh4wlkdo0i.js","async":true}]
-19:["$","script","script-3",{"src":"/kosha-demo/_next/static/chunks/05kgmyk93n7vg.js","async":true}]
-1a:["$","script","script-4",{"src":"/kosha-demo/_next/static/chunks/2gw0h65b-a76j.js","async":true}]
-1b:["$","$L34",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
-22:["$","meta","9",{"property":"og:image:height","content":"630"}]
-23:["$","meta","10",{"property":"og:image:alt","content":"Kosha — personal and shared finance"}]
-24:["$","meta","11",{"property":"og:type","content":"website"}]
-25:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
-26:["$","meta","13",{"name":"twitter:title","content":"Kosha — Personal & shared finance"}]
-27:["$","meta","14",{"name":"twitter:description","content":"Record income and expenses, set spending limits, and save for goals. Try Kosha with sample data and no account."}]
-28:["$","meta","15",{"name":"twitter:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}]
-29:["$","link","16",{"rel":"icon","href":"/kosha-demo/icon.png"}]
-2a:["$","$L36","17",{}]
-10:300
+14:["$","$L33",null,{"home":true,"reference":"2026-12-07"}]
+15:["$","link","0",{"rel":"stylesheet","href":"/kosha-demo/_next/static/chunks/05_otsamt9r4i.css","precedence":"next"}]
+16:["$","script","script-0",{"src":"/kosha-demo/_next/static/chunks/24l69v6cdpbdu.js","async":true}]
+17:["$","script","script-1",{"src":"/kosha-demo/_next/static/chunks/1d1wmaxy3id8c.js","async":true}]
+18:["$","script","script-2",{"src":"/kosha-demo/_next/static/chunks/28n3byy9e5qmt.js","async":true}]
+19:["$","$L34",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
+20:["$","meta","5",{"property":"og:url","content":"https://hushryn.github.io/kosha-demo/"}]
+21:["$","meta","6",{"property":"og:site_name","content":"Kosha"}]
+22:["$","meta","7",{"property":"og:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}]
+23:["$","meta","8",{"property":"og:image:width","content":"1200"}]
+24:["$","meta","9",{"property":"og:image:height","content":"630"}]
+25:["$","meta","10",{"property":"og:image:alt","content":"Kosha — personal and shared finance"}]
+26:["$","meta","11",{"property":"og:type","content":"website"}]
+27:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
+28:["$","meta","13",{"name":"twitter:title","content":"Kosha — Monthly salary and budget planner"}]
+29:["$","meta","14",{"name":"twitter:description","content":"Split your monthly salary into categories and see how much you can spend today. Try the interactive budget planner without signing up."}]
+2a:["$","meta","15",{"name":"twitter:image","content":"https://hushryn.github.io/kosha-demo/og-kosha.png"}]
+2b:["$","link","16",{"rel":"icon","href":"/kosha-demo/icon.png"}]
+2c:["$","$L36","17",{}]
+11:300
 35:null
-2d:true
-10:C
-2c:0
-f:"$undefined"
-2b:"$undefined"
-1c:"$undefined"
+2f:true
+11:C
+2e:0
+10:"$undefined"
+2d:"$undefined"
+1a:"$undefined"
